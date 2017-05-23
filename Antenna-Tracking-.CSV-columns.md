@@ -1,0 +1,1 @@
+The .CSV file saved by the Antenna Tracking module will contain a set of columns. The meaning of each column is described below:
